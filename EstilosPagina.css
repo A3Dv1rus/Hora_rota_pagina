@@ -470,6 +470,7 @@ h1, h2, h3, .brand {
     width: 100%;
     aspect-ratio: 16 / 9;
     display: block;
+    border: none;
     border-radius: 6px;
     background: var(--bg-ink);
 }

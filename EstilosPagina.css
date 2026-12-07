@@ -456,6 +456,10 @@ h1, h2, h3, .brand {
     transition: color 0.25s;
 }
 
+.download-meta.is-downloading {
+    color: #7CE0D0;
+}
+
 .trailer-box {
     max-width: 860px;
     margin-inline: auto;
@@ -480,8 +484,4 @@ h1, h2, h3, .brand {
     text-align: center;
     color: var(--text-muted);
     font-size: 0.9rem;
-}
-
-.download-meta.is-downloading {
-    color: #7CE0D0;
 }

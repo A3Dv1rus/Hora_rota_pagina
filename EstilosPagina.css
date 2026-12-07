@@ -456,6 +456,31 @@ h1, h2, h3, .brand {
     transition: color 0.25s;
 }
 
+.trailer-box {
+    max-width: 860px;
+    margin-inline: auto;
+    background: var(--bg-elevated);
+    border: 2px solid var(--gold-primary);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.trailer-video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    display: block;
+    border-radius: 6px;
+    background: var(--bg-ink);
+}
+
+.trailer-caption {
+    margin-top: 0.75rem;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
 .download-meta.is-downloading {
     color: #7CE0D0;
 }

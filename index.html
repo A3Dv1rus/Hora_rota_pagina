@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hora Rota: Santuario Áureo</title>
+    <link rel="stylesheet" href="EstilosPagina.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="embers-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Menú principal">
+            <a href="#inicio" class="brand">
+                <span class="brand-gear" aria-hidden="true">⚙</span>
+                <span>HORA ROTA</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#historia">El Mundo</a></li>
+                <li><a href="#aventura">Aventura y Jefes</a></li>
+                <li><a href="#controles">Cómo Jugar</a></li>
+                <li><a href="#ediciones">Novedades</a></li>
+                <li><a href="juego/Hora_Rota_Santuario_Aureo_V9.unitypackage" download class="nav-download">Descargar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="badge">Acción • Plataformas • Fantasía Oscura</span>
+                <h1>HORA ROTA:<br><span class="text-gold">SANTUARIO ÁUREO</span></h1>
+                <p class="hero-subtitle">
+                    Adéntrate en catedrales relojeras olvidadas y fundiciones ardientes. Domina el acero, desafía la gravedad y controla el flujo del tiempo para devolver el equilibrio al Gran Péndulo.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://github.com/A3Dv1rus/Hora_rota_pagina/releases/download/untagged-f647bc77bd3ceae7a687/Hora_Rota_Santuario_Aureo_V9.1.zip" class="btn btn-download" id="btn-download-game">
+                        <span class="download-icon" aria-hidden="true">⬇</span>
+                        <span>Descargar Juego</span>
+                    </a>
+                    <a href="#aventura" class="btn btn-secondary">Descubrir el Juego</a>
+                    <a href="#controles" class="btn btn-secondary">Ver Controles</a>
+                </div>
+                <p class="download-meta" id="download-status">Versión Windows / PC • Archivo local listo para jugar</p>
+            </div>
+        </section>
+
+        <section id="historia" class="section">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Un Reino de Piedra, Latón y Fuego</h2>
+                    <p>Explora un universo ilustrado a mano donde el tiempo se ha detenido.</p>
+                </header>
+
+                <div class="grid-2">
+                    <article class="card">
+                        <h3>El Guardián del Tiempo</h3>
+                        <p>
+                            Encarna a un misterioso viajero forjado en piedra antigua, vestido con una túnica verde desgastada y guiado por una llama dorada que arde en su interior. Armado con su viejo báculo, deberá abrirse paso entre engranajes gigantes y ruinas sagradas.
+                        </p>
+                    </article>
+
+                    <article class="card card-accent">
+                        <h3>Dos Mundos por Conquistar</h3>
+                        <p>
+                            Comienza tu travesía bajo la luz dorada de las torres góticas del Santuario y desciende hacia las profundidades del Bastión, donde los hornos volcánicos y el hierro fundido ponen a prueba tus reflejos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="aventura" class="section section-dark">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Poderes, Mejoras y Enemigos</h2>
+                    <p>Todo lo que necesitas para sobrevivir a los peligros del Santuario.</p>
+                </header>
+
+                <div class="grid-3">
+                    <article class="card">
+                        <span class="card-tag tag-patina">Poderes Temporales</span>
+                        <h3>Domina los Segundos</h3>
+                        <p>
+                            Reúne chispas de tiempo al derrotar enemigos para ralentizar a tus rivales en momentos críticos o canalizar esa energía para restaurar tu salud.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-tag tag-gold">La Forja</span>
+                        <h3>Visita al Herrero Vaelen</h3>
+                        <p>
+                            Intercambia las Esquirlas que encuentres en tu camino para mejorar tus habilidades y desbloquear la <strong>Ráfaga Crono</strong>, un potente disparo de energía a distancia.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-tag tag-crimson">Desafío Táctico</span>
+                        <h3>Acorazados del Bastión</h3>
+                        <p>
+                            Guerreros pesados con escudos frontales impenetrables. Deberás saltar sobre ellos y golpear su punto débil en la espalda para derrotarlos.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="bosses-grid">
+                    <article class="boss-card">
+                        <div class="boss-info">
+                            <span class="boss-label">PRIMER JEFE</span>
+                            <h3>Cuco Guardián</h3>
+                            <p>
+                                El colosal centinela mecánico de las torres relojeras. Un duelo aéreo frenético donde deberás dominar los saltos y rebotes con tu arma para esquivar sus embestidas.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="boss-card boss-caldera">
+                        <div class="boss-info">
+                            <span class="boss-label">JEFE FINAL DEL BASTIÓN</span>
+                            <h3>Ariete de Caldera</h3>
+                            <p>
+                                Una bestia blindada que protege la fundición con ráfagas de fuego y vapor. Su coraza resiste golpes directos, por lo que necesitarás aturdirlo a distancia para dejar su núcleo al descubierto.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="controles" class="section">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Controles del Jugador</h2>
+                    <p>Selecciona cualquier acción para conocer cómo ejecutarla en partida.</p>
+                </header>
+
+                <div class="controls-wrapper">
+                    <div class="keys-grid" role="group" aria-label="Controles del juego">
+                        <button class="key-btn active" data-title="Moverse y Saltar" data-keys="A / D + Espacio" data-desc="Desplázate con agilidad por las plataformas. Mantén pulsada la barra espaciadora para alcanzar saltos más altos.">
+                            <kbd>A</kbd><kbd>D</kbd> + <kbd>Espacio</kbd>
+                            <span>Movimiento</span>
+                        </button>
+
+                        <button class="key-btn" data-title="Ataque y Rebote en el Aire" data-keys="WASD + Clic Izquierdo" data-desc="Golpea en cuatro direcciones. Si atacas hacia abajo en el aire sobre enemigos o pinchos, rebotarás hacia arriba para alcanzar zonas altas.">
+                            <kbd>S</kbd> + <kbd>Clic Izq.</kbd>
+                            <span>Combate y Rebote</span>
+                        </button>
+
+                        <button class="key-btn" data-title="Ráfaga Crono" data-keys="F o Clic Derecho" data-desc="Lanza un disparo de energía en línea recta ideal para enemigos blindados. Se desbloquea en la Forja de Vaelen.">
+                            <kbd>F</kbd> / <kbd>Clic Der.</kbd>
+                            <span>Ataque a Distancia</span>
+                        </button>
+
+                        <button class="key-btn" data-title="Curación y Pulso Temporal" data-keys="K (Curar) / L (Ralentizar)" data-desc="Usa tus chispas acumuladas: pulsa K para recuperar un corazón de vida o L para frenar el movimiento de los enemigos cercanos.">
+                            <kbd>K</kbd> / <kbd>L</kbd>
+                            <span>Habilidades</span>
+                        </button>
+
+                        <button class="key-btn" data-title="Explorar y Mejorar" data-keys="E + Teclas 1 al 4" data-desc="Habla con personajes, lee inscripciones antiguas y abre la tienda de la Forja para elegir tus mejoras con los números del 1 al 4.">
+                            <kbd>E</kbd> + <kbd>1-4</kbd>
+                            <span>Interacción</span>
+                        </button>
+                    </div>
+
+                    <aside class="control-detail" aria-live="polite">
+                        <span class="detail-badge" id="detail-keys">A / D + Espacio</span>
+                        <h3 id="detail-title">Moverse y Saltar</h3>
+                        <p id="detail-desc">Desplázate con agilidad por las plataformas. Mantén pulsada la barra espaciadora para alcanzar saltos más altos.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section id="ediciones" class="section section-dark">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Lo Nuevo en Santuario Áureo</h2>
+                    <p>Descubre todo lo que se ha añadido para ofrecer una experiencia completa.</p>
+                </header>
+
+                <div class="timeline-tabs" role="tablist" aria-label="Características destacadas">
+                    <button class="tab-btn active" role="tab" aria-selected="true" data-version="v1">Arte y Estilo</button>
+                    <button class="tab-btn" role="tab" aria-selected="false" data-version="v2">Atmósfera e Interfaz</button>
+                    <button class="tab-btn" role="tab" aria-selected="false" data-version="v3">Expansión del Bastión</button>
+                    <button class="tab-btn" role="tab" aria-selected="false" data-version="v4">Caldera Volcánica</button>
+                </div>
+
+                <article class="version-panel" id="version-content"></article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p><strong>Hora Rota: Santuario Áureo</strong> — Experiencia de Acción y Plataformas 2D.</p>
+        </div>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
